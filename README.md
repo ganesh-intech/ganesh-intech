@@ -36,12 +36,12 @@ I enjoy learning new technologies, collaborating on projects and turning ideas i
 ## GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ganeshkumar1887&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganeshkumar1887&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ganesh-intech&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ganesh-intech&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ganeshkumar1887&theme=tokyonight&hide_border=true&user_timezone=Asia/Kolkata" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=ganesh-intech&theme=tokyonight&hide_border=true&user_timezone=Asia/Kolkata" alt="GitHub Streak"/>
 </p>
 
 ## Technical Skills
