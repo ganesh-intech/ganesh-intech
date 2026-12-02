@@ -183,23 +183,6 @@ An AI-powered educational application designed to help teachers create learning 
 
 ---
 
-
-
----
-
-## 2026 Goals
-
-- Improve software development and problem-solving skills.
-- Build practical full stack applications.
-- Strengthen DSA and core computer science fundamentals.
-- Develop real-world AI/ML projects.
-- Explore Generative AI and LLM applications.
-- Learn DevOps, CI/CD and cloud technologies.
-- Contribute to open-source projects.
-- Continuously learn and grow as a software developer.
-
----
-
 <p align="center">
   <i>Learning continuously. Building consistently. Improving every day.</i>
 </p>
