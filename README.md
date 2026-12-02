@@ -1,19 +1,18 @@
 
-<h1 align="center">Hi, I'm Ganesh Kumar</h1>
+<h1 align="center">Hi, I'm Ganesh Kumar 👋</h1>
 
-<h3 align="center">Software Developer | AI/ML Enthusiast | Full Stack Developer</h3>
+<h3 align="center">
+  Software Engineer | AI/ML Developer | Full Stack Developer
+</h3>
 
 <p align="center">
-  Building practical software solutions through programming, web technologies and artificial intelligence.
+  Passionate about building intelligent applications, scalable web solutions,
+  and data-driven systems through software engineering and AI.
 </p>
 
 <p align="center">
-  <a href="https://github.com/ganeshkumar1887">
-    <img src="https://komarev.com/ghpvc/?username=ganeshkumar1887&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  </a>
-  <a href="https://github.com/ganeshkumar1887?tab=followers">
-    <img src="https://img.shields.io/github/followers/ganeshkumar1887?label=Followers&style=flat" alt="Followers"/>
-  </a>
+  <img src="https://komarev.com/ghpvc/?username=ganesh-intech&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
+  <img src="https://img.shields.io/github/followers/ganesh-intech?label=Followers&style=flat" alt="Followers"/>
 </p>
 
 ---
