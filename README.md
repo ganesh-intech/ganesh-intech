@@ -32,6 +32,7 @@ I'm a B.Tech Computer Science Engineering student specializing in AI & ML, with 
 I enjoy learning new technologies, collaborating on projects and turning ideas into working software.
 
 ---
+
 <p align="center">
   <img
     src="https://streak-stats.demolab.com/?user=ganesh-intech&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata"
