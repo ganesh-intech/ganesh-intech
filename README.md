@@ -33,12 +33,15 @@ I enjoy learning new technologies, collaborating on projects and turning ideas i
 
 ---
 
+
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=ganesh-intech&theme=tokyonight&hide_border=true&timezone=Asia%2FKolkata"
-    alt="GitHub Streak"
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=ganesh-intech&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak Stats"
+    width="100%"
   />
 </p>
+
 
 ## Technical Skills
 
