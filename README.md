@@ -34,13 +34,18 @@ I enjoy learning new technologies, collaborating on projects and turning ideas i
 ---
 
 
+
+<!-- GitHub Streak Stats - IST Optimized -->
 <p align="center">
-  <img
-    src="https://github-readme-streak-stats-eight.vercel.app/?user=ganesh-intech&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak Stats"
-    width="100%"
-  />
+  <a href="https://git.io/streak-stats">
+    <img
+      src="https://streak-stats.demolab.com/?user=ganesh-intech&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&mode=daily&timezone=Asia%2FKolkata"
+      alt="Ganesh Kumar GitHub Streak"
+      width="100%"
+    />
+  </a>
 </p>
+
 
 
 ## Technical Skills
