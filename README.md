@@ -36,15 +36,17 @@ I enjoy learning new technologies, collaborating on projects and turning ideas i
 
 
 <!-- GitHub Streak Stats - IST Optimized -->
+
 <p align="center">
   <a href="https://git.io/streak-stats">
     <img
-      src="https://streak-stats.demolab.com/?user=ganesh-intech&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&mode=daily&timezone=Asia%2FKolkata"
+      src="https://streak-stats.demolab.com?user=ganesh-intech&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D&mode=daily&timezone=Asia%2FKolkata&cache_seconds=1800"
       alt="Ganesh Kumar GitHub Streak"
       width="100%"
     />
   </a>
 </p>
+
 
 
 
