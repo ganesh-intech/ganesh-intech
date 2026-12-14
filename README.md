@@ -1,5 +1,5 @@
 
-<1 align="center">Hi, I'm Ganesh Kumar 👋</h1>
+<h1 align="center">Hi, I'm Ganesh Kumar 👋</h1>
 
 <h3 align="center">
   Software Engineer | AI/ML Developer | Full Stack Developer
